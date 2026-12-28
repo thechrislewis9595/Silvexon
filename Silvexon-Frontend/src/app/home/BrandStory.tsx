@@ -8,13 +8,13 @@ const BrandStory = () => {
       <div className="mx-auto max-w-4xl px-4">
         {/* Eyebrow */}
         <p className="text-center text-[10px] md:text-xs font-medium uppercase tracking-[0.2em] text-[#E6D7A3] mb-3">
-          Delhi · Since 2026 · Built by Portnova
+          Delhi · Since 2026 · Built by Silvexon
         </p>
 
         {/* Main Heading */}
         <h2 className="text-center font-heading text-4xl md:text-6xl font-extrabold tracking-tight text-white leading-tight mb-6">
           RUN BY{' '}
-          <span className="block font-serif italic font-normal text-[#E6D7A3]">Portnova.</span>
+          <span className="block font-serif italic font-normal text-[#E6D7A3]">Silvexon.</span>
         </h2>
 
         {/* Paragraph 1 */}
