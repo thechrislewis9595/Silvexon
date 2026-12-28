@@ -279,7 +279,7 @@ const OrderTrackingInteractive = () => {
         <div className="space-y-6">
           <DeliveryInfo
             deliveryPartner="Standard Delivery"
-            partnerContact="+91 9217765016"
+            partnerContact="+91 9205195112"
             expectedDelivery="5-7 business days"
             deliveryAddress={`${address.addressLine1 || ''}, ${address.city || ''}, ${address.state || ''} - ${address.pincode || ''}`}
             customerName={order.full_name}

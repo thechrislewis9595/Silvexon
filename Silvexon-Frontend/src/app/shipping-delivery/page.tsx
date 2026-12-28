@@ -269,7 +269,7 @@ export default function ShippingDeliveryPage() {
                 </a>
               </p>
               <p className="text-base">
-                <strong>Phone:</strong> +91 9217765016
+                <strong>Phone:</strong> +91 9205195112
               </p>
               <p className="text-base">
                 <strong>Working Hours:</strong> Mon-Sat: 10 AM - 7 PM (IST)

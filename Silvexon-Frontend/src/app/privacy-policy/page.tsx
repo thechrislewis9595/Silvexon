@@ -23,7 +23,7 @@ export default function PrivacyPolicyPage() {
         >
           <div className="prose prose-lg max-w-none text-[#374151]">
             <p className="text-base">
-              At <strong className="text-[#E63946]">Silvexon TRADE PRIVATE LIMITED</strong>, we
+              At <strong className="text-[#E63946]">SILVEXON PRIVATE LIMITED</strong>, we
               value your privacy and are committed to protecting your personal information. This
               policy describes how we collect, use, and safeguard your data through our ecommerce
               store, mobile application, and social platforms. It also explains the purpose of data
@@ -350,7 +350,7 @@ export default function PrivacyPolicyPage() {
                 </a>
               </p>
               <p className="text-base">
-                <strong>Phone:</strong> +91-7217890016, 9217765016
+                <strong>Phone:</strong> +91-9205195112
               </p>
               <p className="text-base">
                 <strong>Working Hours:</strong> Monday to Friday, 10:00 AM – 6:00 PM
@@ -378,7 +378,7 @@ export default function PrivacyPolicyPage() {
                 </a>
               </p>
               <p className="text-base">
-                <strong>Phone:</strong> +91-7217890016, 9217765016
+                <strong>Phone:</strong> +91-9205195112
               </p>
               <p className="text-base">
                 <strong>Address:</strong> Shop no. 3 DDA MARKET CSC, JAGRITI ENCLAVE SHAHDARA DELHI

@@ -43,7 +43,7 @@ const timeline = [
   {
     year: '2025',
     title: 'The Beginning',
-    desc: 'Silvexon was founded on 23 December 2025 under Silvexon TRADE PRIVATE LIMITED with a simple vision — to make trendy fashion clothing accessible to everyone.',
+    desc: 'Silvexon was founded on 16 June 2026 under SILVEXON PRIVATE LIMITED with a simple vision — to make trendy fashion clothing accessible to everyone.',
   },
   {
     year: '2026',
@@ -134,10 +134,10 @@ export default function AboutPage() {
             </p>
             <p className="mt-4 text-[#7A7A7A] leading-relaxed">
               <strong className="text-[#1A1A2E]">
-                Silvexon is managed and handled by Silvexon TRADE PRIVATE LIMITED
+                Silvexon is managed and handled by SILVEXON PRIVATE LIMITED
               </strong>
               , a Private Limited Company incorporated on{' '}
-              <strong className="text-[#1A1A2E]">23 December 2025</strong>. We believe that every
+              <strong className="text-[#1A1A2E]">16 June 2026</strong>. We believe that every
               outfit tells a story, and our carefully curated collections help you tell yours — with
               pieces that reflect your personality, style, and the confidence you carry.
             </p>
@@ -153,7 +153,7 @@ export default function AboutPage() {
             <div className="grid grid-cols-2 gap-4 text-sm">
               <div>
                 <p className="text-[#7A7A7A]">Founded</p>
-                <p className="font-semibold text-[#1A1A2E]">23 Dec 2025</p>
+                <p className="font-semibold text-[#1A1A2E]">16 June 2026</p>
               </div>
               <div>
                 <p className="text-[#7A7A7A]">Type</p>
@@ -161,7 +161,7 @@ export default function AboutPage() {
               </div>
               <div>
                 <p className="text-[#7A7A7A]">Managed By</p>
-                <p className="font-semibold text-[#1A1A2E]">Silvexon TRADE PRIVATE LIMITED</p>
+                <p className="font-semibold text-[#1A1A2E]">SILVEXON PRIVATE LIMITED</p>
               </div>
               <div>
                 <p className="text-[#7A7A7A]">Constitution</p>
@@ -194,10 +194,10 @@ export default function AboutPage() {
               <div>
                 <p className="text-[#7A7A7A]">Phone</p>
                 <a
-                  href="tel:+917217890016"
+                  href="tel:+919205195112"
                   className="font-semibold text-[#E63946] hover:underline"
                 >
-                  +91-7217890016, 9217765016
+                  +91-9205195112
                 </a>
               </div>
               <div>

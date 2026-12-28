@@ -12,7 +12,7 @@ export default function TermsAndConditionsPage() {
         {/* Page Header */}
         <div className="mb-8" data-aos="fade-up">
           <h1 className="text-3xl md:text-4xl font-bold text-[#1A2A3A] mb-2">Terms & Conditions</h1>
-          <p className="text-[#6B7280] text-sm">Legal Entity: Silvexon TRADE PRIVATE LIMITED</p>
+          <p className="text-[#6B7280] text-sm">Legal Entity: SILVEXON PRIVATE LIMITED</p>
           <p className="text-[#6B7280] text-sm">Last Updated: January 2026</p>
         </div>
 
@@ -23,7 +23,7 @@ export default function TermsAndConditionsPage() {
         >
           <div className="prose prose-lg max-w-none text-[#374151]">
             <p className="text-base">
-              Welcome to <strong className="text-[#E63946]">Silvexon TRADE PRIVATE LIMITED</strong>.
+              Welcome to <strong className="text-[#E63946]">SILVEXON PRIVATE LIMITED</strong>.
               By accessing and using our services, you accept and agree to be bound by the terms and
               provisions of this agreement. If you do not agree to these terms, please do not use
               our services.
@@ -36,7 +36,7 @@ export default function TermsAndConditionsPage() {
               1. Acceptance of Terms
             </h2>
             <p className="text-base">
-              By accessing and using Silvexon TRADE PRIVATE LIMITED services, you accept and agree
+              By accessing and using SILVEXON PRIVATE LIMITED services, you accept and agree
               to be bound by the terms and provisions of this agreement. If you do not agree to
               these terms, please do not use our services.
             </p>
@@ -266,7 +266,7 @@ export default function TermsAndConditionsPage() {
                 </a>
               </p>
               <p className="text-base">
-                <strong>Phone:</strong> +91-7217890016, 9217765016
+                <strong>Phone:</strong> +91-7217890016, 9205195112
               </p>
               <p className="text-base">
                 <strong>Working Hours:</strong> Monday to Friday, 10:00 AM – 6:00 PM
@@ -295,7 +295,7 @@ export default function TermsAndConditionsPage() {
                 </a>
               </p>
               <p className="text-base">
-                <strong>Phone:</strong> +91-7217890016, 9217765016
+                <strong>Phone:</strong> +91-9205195112
               </p>
               <p className="text-base">
                 <strong>Address:</strong> Shop no. 3 DDA MARKET CSC, JAGRITI ENCLAVE SHAHDARA DELHI

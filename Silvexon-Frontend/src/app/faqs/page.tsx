@@ -150,7 +150,7 @@ const faqCategories = [
       {
         question: 'How can I contact customer support?',
         answer:
-          'You can reach us via email at contact@silvexon.online or call us at +91 9217765016. Our support team is available Monday to Saturday, 10 AM to 7 PM (IST).',
+          'You can reach us via email at contact@silvexon.online or call us at +91 9205195112. Our support team is available Monday to Saturday, 10 AM to 7 PM (IST).',
       },
       {
         question: 'Do you have a physical store?',

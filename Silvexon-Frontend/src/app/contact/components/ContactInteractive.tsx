@@ -69,8 +69,8 @@ const ContactInteractive = () => {
               </div>
               <h3 className="mb-2 font-semibold text-[#1A1A2E]">Call Us</h3>
               <p className="text-sm text-[#7A7A7A] mb-2">Mon-Sat: 10 AM - 7 PM</p>
-              <a href="tel:+917217890016" className="text-[#E63946] hover:underline font-medium">
-                +91-7217890016, 9217765016
+              <a href="tel:+919205195112" className="text-[#E63946] hover:underline font-medium">
+                +91-9205195112
               </a>
             </div>
 
@@ -110,11 +110,11 @@ const ContactInteractive = () => {
               <div className="space-y-3 text-sm">
                 <div>
                   <p className="text-[#7A7A7A]">Managed By</p>
-                  <p className="font-semibold text-[#1A1A2E]">Silvexon TRADE PRIVATE LIMITED</p>
+                  <p className="font-semibold text-[#1A1A2E]">SILVEXON PRIVATE LIMITED</p>
                 </div>
                 <div>
                   <p className="text-[#7A7A7A]">Founded</p>
-                  <p className="font-semibold text-[#1A1A2E]">23 December 2025</p>
+                  <p className="font-semibold text-[#1A1A2E]">16 June 2026</p>
                 </div>
                 <div>
                   <p className="text-[#7A7A7A]">Constitution</p>

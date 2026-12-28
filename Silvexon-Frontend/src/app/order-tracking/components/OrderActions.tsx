@@ -20,7 +20,7 @@ const COMPANY_DETAILS = {
   tagline: 'Premium Fashion & Lifestyle Products',
   address: 'Shop no. 3 DDA MARKET CSC JAGRITI ENCLAVE SHAHDARA DELHI 110092',
   email: 'support@silvexon.online',
-  phone: '+91-7217890016, 9217765016',
+  phone: '+91-9205195112',
   gstin: 'GSTINF239230',
   cin: 'U74999MH2020PTC345678',
   logoUrl: '/assets/images/logo.png',

@@ -78,7 +78,7 @@ export default function ProductDetailsPage() {
               <h3 className="mb-4 font-heading text-lg font-bold text-[#1A1A2E]">Contact Us</h3>
               <ul className="space-y-2 text-sm text-[#7A7A7A]">
                 <li>Email: contact@silvexon.online</li>
-                <li>Phone: +91 9217765016</li>
+                <li>Phone: +91 9205195112</li>
                 <li>Hours: Mon-Sat, 10AM-7PM</li>
               </ul>
             </div>

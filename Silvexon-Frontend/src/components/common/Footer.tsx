@@ -385,7 +385,7 @@ const Footer = () => {
             <div className="space-y-2 text-sm text-[#7A7A7A]">
               <p className="flex items-center gap-2">
                 <Icon name="PhoneIcon" size={16} />
-                +91 9217765016
+                +91 9205195112
               </p>
               <p className="flex items-center gap-2">
                 <Icon name="EnvelopeIcon" size={16} />

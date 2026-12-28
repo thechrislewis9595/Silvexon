@@ -160,7 +160,7 @@ export default function ReturnPolicyPage() {
                 </a>
               </p>
               <p className="text-base">
-                <strong>Phone:</strong> +91-7217890016, 9217765016
+                <strong>Phone:</strong> +91-9205195112
               </p>
               <p className="text-base">
                 <strong>Customer Support:</strong> Available 9 AM - 6 PM (Mon-Sat)
