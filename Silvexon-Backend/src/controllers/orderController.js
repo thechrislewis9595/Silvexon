@@ -37,14 +37,12 @@ exports.getAnalyticsSummary = async (req, res) => {
        FROM orders`,
     );
 
-    // ✅ FIXED: removed CONVERT_TZ (DB already stores IST)
     const [todayRows] = await db.execute(
       `SELECT COUNT(*) AS today_orders
        FROM orders
        WHERE DATE(created_at) = CURDATE()`,
     );
 
-    // ✅ FIXED: removed CONVERT_TZ on SELECT and WHERE
     const [last7Rows] = await db.execute(
       `SELECT
          DATE(created_at) AS day_key,
