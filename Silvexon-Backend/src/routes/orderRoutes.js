@@ -6,7 +6,7 @@ const { uploadReportImage } = require("../middleware/upload");
 
 router.get("/addresses", authenticate, orderController.getUserAddresses);
 
-router.post("/addresses", authenticate, orderController.address);
+router.post("/addresses", authenticate, orderController.addAddress);
 
 router.put(
   "/addresses/:addressId/default",
